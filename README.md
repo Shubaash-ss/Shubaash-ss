@@ -4,7 +4,7 @@
 
 I'm a Mechanical Engineering graduate who transitioned through a role as an Associate Analyst at Cognizant (IOA Media Intelligence) and later completed an Advanced Data Science & AI certification. I'm currently focused on building strong end-to-end ML projects and preparing for entry-level Data Science roles.
 
-- 🔭 I'm currently building an end-to-end ML project 
+- ✅ Built and deployed an end-to-end ML project — Health Insurance Premium Predictor
 - 🌱 I'm currently learning MLOps, GenAI/LLM app development, and deployment (AWS Elastic Beanstalk)
 - 💼 Former Associate Analyst at Cognizant (IOA Media Intelligence)
 - 🎯 Looking for entry-level Data Science / Data Analyst opportunities 
@@ -27,8 +27,12 @@ I'm a Mechanical Engineering graduate who transitioned through a role as an Asso
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
 
 ### 📌 Featured Project
+**Health Insurance Premium Predictor** — Regression model predicting insurance
+premiums from applicant demographics and medical history, using two age-split
+models with a live Streamlit demo.
 
- End-to-end ML, with a modular production-style pipeline (data ingestion → transformation → training → prediction)
+🔗 [Live Demo](https://ml-health-insurance-premium-prediction-ss.streamlit.app) · [Code](https://github.com/Shubaash-ss/ml-health-insurance-premium-prediction)
+ 
 
 ---
 ⭐ Portfolio and project links coming soon — check my pinned repositories below.
